@@ -1,14 +1,19 @@
 ### Howdy 👋
 
-#### I'm Rohin, currently working as a Full Stack Software Engineer who is a lifelong learner that has a passion and curiosity for delivering value through tech
+#### I'm Rohin, a Tech Lead working on our GraphQL Supergraph, DevOps and platform engineering. Lifelong learner with a passion and curiosity for delivering value through tech
+
+- 🔭 Currently leading work on a federated GraphQL **Supergraph** and the CI/CD, infrastructure and tooling around it
+- ⚙️ Day to day: GraphQL Federation, Terraform, Kubernetes, CI/CD pipelines and AWS
 
 <p align="center">
- <a href="https://rohinchopra.com">My Website<a/>
+ <a href="https://rohinchopra.com">My Website</a>
 </p>
 <hr/>
 
 #### Tech
 
+![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql)
+![Apollo GraphQL](https://img.shields.io/badge/-Apollo%20GraphQL-311C87?style=flat-square&logo=apollographql)
 ![Typescript](https://img.shields.io/badge/-TypeScript-black?style=flat-square&logo=typescript)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
 ![Nodejs](https://img.shields.io/badge/-Nodejs-black?style=flat-square&logo=Node.js)
@@ -25,6 +30,9 @@
 ![MySQL](https://img.shields.io/badge/-MySQL-black?style=flat-square&logo=mysql)
 ![Heroku](https://img.shields.io/badge/-Heroku-430098?style=flat-square&logo=heroku)
 ![Amazon AWS](https://img.shields.io/badge/Amazon%20AWS-232F3E?style=flat-square&logo=amazon-aws)
+![Terraform](https://img.shields.io/badge/-Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)
 
