@@ -1,86 +1,108 @@
-### Howdy 👋
-
-#### I'm Rohin, a Tech Lead working on our GraphQL Supergraph, DevOps and platform engineering. Lifelong learner with a passion and curiosity for delivering value through tech
-
-- 🔭 Currently leading work on a federated GraphQL **Supergraph** and the CI/CD, infrastructure and tooling around it
-- ⚙️ Day to day: GraphQL Federation, Terraform, Kubernetes, CI/CD pipelines and AWS
+<h1 align="center">Hey, I'm Rohin 👋</h1>
 
 <p align="center">
- <a href="https://rohinchopra.com">My Website</a>
+  <a href="https://rohinchopra.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=E10098&center=true&vCenter=true&width=600&lines=Tech+Lead+%40+Melbourne+%F0%9F%87%A6%F0%9F%87%BA;Building+a+federated+GraphQL+Supergraph;DevOps+%E2%80%A2+Platform+%E2%80%A2+Cloud;Shipping+pipelines%2C+not+tickets+%F0%9F%9A%80;Cricket+addict+%F0%9F%8F%8F" alt="Typing SVG" />
+  </a>
 </p>
-<hr/>
 
-#### Tech
+<p align="center">
+  <a href="https://rohinchopra.com"><img src="https://img.shields.io/badge/Website-rohinchopra.com-000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/rohin-chopra-2b38791a0/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://twitter.com/RohinChopra3"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white" /></a>
+</p>
 
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql)
-![Apollo GraphQL](https://img.shields.io/badge/-Apollo%20GraphQL-311C87?style=flat-square&logo=apollographql)
-![Typescript](https://img.shields.io/badge/-TypeScript-black?style=flat-square&logo=typescript)
-![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
-![Nodejs](https://img.shields.io/badge/-Nodejs-black?style=flat-square&logo=Node.js)
-![React](https://img.shields.io/badge/-React-black?style=flat-square&logo=react)
-![Java](https://img.shields.io/badge/-java-E34A86?style=flat-square&logo=java)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c)
-![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=Python)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-563D7C?style=flat-square&logo=bootstrap)
-![MongoDB](https://img.shields.io/badge/-MongoDB-black?style=flat-square&logo=mongodb)
-![Redis](https://img.shields.io/badge/-Redis-black?style=flat-square&logo=Redis)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql)
-![MySQL](https://img.shields.io/badge/-MySQL-black?style=flat-square&logo=mysql)
-![Heroku](https://img.shields.io/badge/-Heroku-430098?style=flat-square&logo=heroku)
-![Amazon AWS](https://img.shields.io/badge/Amazon%20AWS-232F3E?style=flat-square&logo=amazon-aws)
-![Terraform](https://img.shields.io/badge/-Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)
+---
 
-### Certifications
+### 🧑‍💻 About me
 
-<div style="display:flex">
- <a href="https://www.credly.com/badges/0de86e9f-7c45-4742-9e19-a2ea96146e8b/public_url" target="_blank" rel="noopener noreferrer">
-  <img src="https://github.com/Rohin1212/Rohin1212/blob/main/aws-certified-cloud-practitioner.png?raw=true" width="100" height="100" alt="AWS
-  Certified Cloud Practitioner">
- </a>
- <a href="https://www.credly.com/badges/2ec87625-d619-4406-9ba9-d0e9af970762/public_url" target="_blank" rel="noopener noreferrer">
-   <img src="https://github.com/Rohin1212/Rohin1212/blob/main/aws-certified-solutions-architect-associate.png?raw=true" width="100"
-       height="100" alt="AWS Certified Solutions Architect Associate">
- </a>
- <a href="https://www.credly.com/badges/63f3393b-c671-41a1-a82c-37dc922cded4/public_url" target="_blank" rel="noopener noreferrer">
-   <img src="https://github.com/Rohin1212/Rohin1212/blob/main/aws-certified-developer-associate.png?raw=true" width="100" height="100"
-       alt="AWS Certified Developer Associate">
- </a>
- <a href="https://www.credly.com/badges/63f3393b-c671-41a1-a82c-37dc922cded4/public_url" target="_blank" rel="noopener noreferrer">
-   <img src="https://github.com/Rohin1212/Rohin1212/blob/main/aws-certified-sysops-administrator-associate.png?raw=true" width="100" height="100"
-       alt="AWS SysOps Administrator Associate">
- </a>
-  <a href="https://www.credly.com/badges/87c34aa0-073c-49b6-8864-52d86b783ecd/public_url" target="_blank" rel="noopener noreferrer">
-   <img src="https://github.com/Rohin1212/Rohin1212/blob/main/aws-certified-security-specialty.png?raw=true" width="100" height="100"
-       alt="AWS Security Specialty">
- </a>
- </a>
-  <a href="https://www.credly.com/badges/9ff1badd-38a1-4e66-816d-91a7f7865a91/public_url" target="_blank" rel="noopener noreferrer">
-   <img src="https://github.com/Rohin1212/Rohin1212/blob/main/aws-certified-database-specialty.png?raw=true" width="100" height="100"
-       alt="AWS Database Specialty">
- </a>
- <a href="https://www.credly.com/badges/b86199bb-6f5b-4825-b0d5-3726cf8284ec/public_url" target="_blank" rel="noopener noreferrer">
-   <img src="https://github.com/Rohin1212/Rohin1212/blob/main/aws-certified-solutions-architect-professional.png?raw=true" width="100" height="100"
-       alt="AWS Solutions Architect Professional">
- </a>
- <a href="https://www.credly.com/badges/b86199bb-6f5b-4825-b0d5-3726cf8284ec/public_url" target="_blank" rel="noopener noreferrer">
-   <img src="https://github.com/Rohin1212/Rohin1212/blob/main/microsoft-certified-fundamentals-badge.svg?raw=true" width="100" height="100"
-       alt="AZ 900">
- </a>
-<a href="https://www.credly.com/badges/f7404221-d8ad-4725-bf17-b4d5fbd57291/public_url" target="_blank" rel="noopener noreferrer">
-   <img src="https://github.com/Rohin1212/Rohin1212/blob/main/hashicorp-certified-terraform-associate-003.png?raw=true" width="100" height="100"
-       alt="HashiCorp Certified: Terraform Associate">
- </a>
-</div>
+```ts
+const rohin = {
+  role: "Tech Lead",
+  location: "Melbourne, Australia",
+  focus: ["GraphQL Supergraph", "DevOps", "Platform Engineering", "Cloud"],
+  background: "Full-stack engineer turned tech lead",
+  currentlyDoing: [
+    "Leading teams and setting technical direction",
+    "Designing a federated GraphQL Supergraph",
+    "Building CI/CD pipelines & golden-path templates",
+    "Infrastructure as Code with Terraform on AWS & Kubernetes",
+  ],
+  certifications: "9 and counting (AWS, Azure, HashiCorp)",
+  funFact: "Will happily lose hours debating the last cricket match 🏏",
+};
+```
 
-#### BIO
+### 🚀 What I'm up to
 
-- 📫 Ping me: <a href="https://github.com/Rohin1212">![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)</a>
-  <a href="https://twitter.com/RohinChopra3">![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white)</a>
-  <a href="https://www.linkedin.com/in/rohin-chopra-2b38791a0/">![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)</a>
-- ⚡️ Fun fact: I'm a cricket addict and if you ever want to waste hours discussing the last match ? You know where to find me!
+- 🧭 **Leading** engineers, shaping architecture and keeping delivery moving
+- 🕸️ **Supergraph** — federating services into a single GraphQL API, with schema checks and governance baked in
+- ⚙️ **DevOps & Platform** — CI/CD pipelines, reusable templates, and self-service tooling so teams ship faster
+- ☁️ **Cloud & IaC** — AWS, Kubernetes and Terraform, all the way down
+- 🌐 **Full stack** — still happy writing TypeScript, Node.js and React when it counts
+- 📚 **Always learning** — currently going deeper on platform engineering and developer experience
+
+---
+
+### 🛠️ Toolbox
+
+**Languages**
+<br/>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-E34A86?style=for-the-badge&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**APIs & Frameworks**
+<br/>
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+![Apollo GraphQL](https://img.shields.io/badge/Apollo%20GraphQL-311C87?style=for-the-badge&logo=apollographql&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+**Cloud, DevOps & Platform**
+<br/>
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Harness](https://img.shields.io/badge/Harness-00ADE4?style=for-the-badge&logo=harness&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+**Data**
+<br/>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+---
+
+### 🏅 Certifications
+
+<p align="center">
+  <a href="https://www.credly.com/badges/b86199bb-6f5b-4825-b0d5-3726cf8284ec/public_url"><img src="https://github.com/Rohin1212/Rohin1212/blob/main/aws-certified-solutions-architect-professional.png?raw=true" width="90" alt="AWS Solutions Architect Professional"></a>
+  <a href="https://www.credly.com/badges/87c34aa0-073c-49b6-8864-52d86b783ecd/public_url"><img src="https://github.com/Rohin1212/Rohin1212/blob/main/aws-certified-security-specialty.png?raw=true" width="90" alt="AWS Security Specialty"></a>
+  <a href="https://www.credly.com/badges/9ff1badd-38a1-4e66-816d-91a7f7865a91/public_url"><img src="https://github.com/Rohin1212/Rohin1212/blob/main/aws-certified-database-specialty.png?raw=true" width="90" alt="AWS Database Specialty"></a>
+  <a href="https://www.credly.com/badges/2ec87625-d619-4406-9ba9-d0e9af970762/public_url"><img src="https://github.com/Rohin1212/Rohin1212/blob/main/aws-certified-solutions-architect-associate.png?raw=true" width="90" alt="AWS Solutions Architect Associate"></a>
+  <a href="https://www.credly.com/badges/63f3393b-c671-41a1-a82c-37dc922cded4/public_url"><img src="https://github.com/Rohin1212/Rohin1212/blob/main/aws-certified-developer-associate.png?raw=true" width="90" alt="AWS Developer Associate"></a>
+  <a href="https://www.credly.com/badges/63f3393b-c671-41a1-a82c-37dc922cded4/public_url"><img src="https://github.com/Rohin1212/Rohin1212/blob/main/aws-certified-sysops-administrator-associate.png?raw=true" width="90" alt="AWS SysOps Administrator Associate"></a>
+  <a href="https://www.credly.com/badges/0de86e9f-7c45-4742-9e19-a2ea96146e8b/public_url"><img src="https://github.com/Rohin1212/Rohin1212/blob/main/aws-certified-cloud-practitioner.png?raw=true" width="90" alt="AWS Cloud Practitioner"></a>
+  <a href="https://www.credly.com/badges/f7404221-d8ad-4725-bf17-b4d5fbd57291/public_url"><img src="https://github.com/Rohin1212/Rohin1212/blob/main/hashicorp-certified-terraform-associate-003.png?raw=true" width="90" alt="HashiCorp Terraform Associate"></a>
+  <a href="https://www.credly.com/badges/b86199bb-6f5b-4825-b0d5-3726cf8284ec/public_url"><img src="https://github.com/Rohin1212/Rohin1212/blob/main/microsoft-certified-fundamentals-badge.svg?raw=true" width="90" alt="Microsoft Azure Fundamentals (AZ-900)"></a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Rohin-Chopra&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohin-Chopra&layout=compact&hide_border=true&theme=tokyonight" height="165" alt="Top languages" />
+</p>
+
+<p align="center">
+  <i>📫 Want to chat about GraphQL, platform engineering, or last night's cricket? <a href="https://www.linkedin.com/in/rohin-chopra-2b38791a0/">Reach out!</a></i>
+</p>
