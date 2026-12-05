@@ -28,7 +28,7 @@ const rohin = {
     "Building CI/CD pipelines & golden-path templates",
     "Infrastructure as Code with Terraform on AWS & Kubernetes",
   ],
-  certifications: "9 and counting (AWS, Azure, HashiCorp)",
+  certifications: "11 and counting (AWS, Apollo GraphQL, HashiCorp, Azure)",
   funFact: "Will happily lose hours debating the last cricket match 🏏",
 };
 ```
@@ -92,6 +92,8 @@ const rohin = {
   <a href="https://www.credly.com/badges/63f3393b-c671-41a1-a82c-37dc922cded4/public_url"><img src="https://github.com/Rohin1212/Rohin1212/blob/main/aws-certified-developer-associate.png?raw=true" width="90" alt="AWS Developer Associate"></a>
   <a href="https://www.credly.com/badges/63f3393b-c671-41a1-a82c-37dc922cded4/public_url"><img src="https://github.com/Rohin1212/Rohin1212/blob/main/aws-certified-sysops-administrator-associate.png?raw=true" width="90" alt="AWS SysOps Administrator Associate"></a>
   <a href="https://www.credly.com/badges/0de86e9f-7c45-4742-9e19-a2ea96146e8b/public_url"><img src="https://github.com/Rohin1212/Rohin1212/blob/main/aws-certified-cloud-practitioner.png?raw=true" width="90" alt="AWS Cloud Practitioner"></a>
+  <a href="https://www.apollographql.com/tutorials/certifications/079ad942-0b2a-4a00-b316-337d7359b887"><img src="badges/apollo-graph-developer-professional.svg" width="90" alt="Apollo Graph Developer Professional"></a>
+  <a href="https://www.apollographql.com/tutorials/certifications/43e95e05-739c-4039-bea8-340be256885e"><img src="badges/apollo-graph-developer-associate.svg" width="90" alt="Apollo Graph Developer Associate"></a>
   <a href="https://www.credly.com/badges/f7404221-d8ad-4725-bf17-b4d5fbd57291/public_url"><img src="https://github.com/Rohin1212/Rohin1212/blob/main/hashicorp-certified-terraform-associate-003.png?raw=true" width="90" alt="HashiCorp Terraform Associate"></a>
   <a href="https://www.credly.com/badges/b86199bb-6f5b-4825-b0d5-3726cf8284ec/public_url"><img src="https://github.com/Rohin1212/Rohin1212/blob/main/microsoft-certified-fundamentals-badge.svg?raw=true" width="90" alt="Microsoft Azure Fundamentals (AZ-900)"></a>
 </p>
